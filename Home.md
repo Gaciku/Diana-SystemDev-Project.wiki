@@ -1,11 +1,14 @@
 # TO-DO LIST APP
 
-## The to-do list app is a simple app that is used to maintain our day-to-day tasks or list everything that we have to do, with the most important tasks at the top of the list, and the least important tasks at the bottom. It is helpful in planning our daily schedules. Users can add more tasks at any time and delete a task that has been completed. 
+## About the project
+The to-do list app is a simple app that is used to maintain our day-to-day tasks or list everything that we have to do, with the most important tasks at the top of the list, and the least important tasks at the bottom. It is helpful in planning our daily schedules. Users can add more tasks at any time and delete a task that has been completed. 
 
-## The app will help in relieving much of the stress encountered when tackling complex tasks by offering a way to increase productivity, stopping you from forgetting things, helps prioritise tasks, manage tasks effectively, use time wisely and improve time management.
+## Problems the app will solve
+The app will help in relieving much of the stress encountered when tackling complex tasks by offering a way to increase productivity, stopping you from forgetting things, helps prioritize tasks, manage tasks effectively, use time wisely and improve time management.
 
 
-## Some of the features of the app will include;
+## Features
+Some of the features of the app will include;
 * App log-in
 * Creating or adding a new task
 * Update tasks
@@ -14,7 +17,8 @@
 * Delete tasks
 * Exit the app
 
-## Some of the risks of the project include;
+## Risks
+Some of the risks of the project include;
 * Security issues to user's private data.
 * App visibility-There's pressure to create an app that stands out and attracts users’ attention. You won’t be able to meet your customers’ demands until you design an application with cutting-edge features.
 
