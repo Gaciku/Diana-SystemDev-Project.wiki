@@ -1,3 +1,4 @@
+
 # TO-DO LIST APP
 
 ## About the project
@@ -22,3 +23,6 @@ Some of the risks of the project include;
 * Security issues to user's private data.
 * App visibility-There's pressure to create an app that stands out and attracts users’ attention. You won’t be able to meet your customers’ demands until you design an application with cutting-edge features.
 
+## Flowchart
+
+<img width="548" alt="Todoapp flowchart" src="https://github.com/Gaciku/Diana-SystemDev-Project/assets/125886332/877d1cca-4ef8-4670-8342-44216c8e8f7b">
