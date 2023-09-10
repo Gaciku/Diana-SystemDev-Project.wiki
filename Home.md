@@ -26,20 +26,19 @@ Some of the risks of the project include;
 
 ### Flowchart
 
-         <img width="548" alt="Todoapp flowchart" src="https://github.com/Gaciku/Diana-SystemDev-Project/assets/125886332/877d1cca-4ef8-4670-8342-44216c8e8f7b">
+<img width="548" alt="Todoapp flowchart" src="https://github.com/Gaciku/Diana-SystemDev-Project/assets/125886332/877d1cca-4ef8-4670-8342-44216c8e8f7b">
 
 ### Dataflow diagram
 
-        <img width="292" alt="data flow diagram" src="https://github.com/Gaciku/Diana-SystemDev-Project/assets/125886332/a4104a66-10ed-4a71-be5e-af0d58595dfa">
+<img width="292" alt="data flow diagram" src="https://github.com/Gaciku/Diana-SystemDev-Project/assets/125886332/a4104a66-10ed-4a71-be5e-af0d58595dfa">
 
 ###  Use case diagram
 
-        <img width="386" alt="Use Case Diagram" src="https://github.com/Gaciku/Diana-SystemDev-Project/assets/125886332/b2f7677e-e6e7-4bc3-930d-2a8c224519b0">
+<img width="386" alt="Use Case Diagram" src="https://github.com/Gaciku/Diana-SystemDev-Project/assets/125886332/b2f7677e-e6e7-4bc3-930d-2a8c224519b0">
 
 ###  class diagram
 
-        <img width="438" alt="class diagram" src="https://github.com/Gaciku/Diana-SystemDev-Project/assets/125886332/83f14fed-b4bb-464a-b3ab-f63477238762">
-
+<img width="438" alt="class diagram" src="https://github.com/Gaciku/Diana-SystemDev-Project/assets/125886332/83f14fed-b4bb-464a-b3ab-f63477238762">
 
 
 
